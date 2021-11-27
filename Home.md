@@ -1,7 +1,7 @@
 ![image](https://user-images.githubusercontent.com/95132684/143720810-ff29e4c8-d2aa-4062-9a89-1c9b63370796.png)
 # My Skill_Up Plan
 
-### Areas to Cover
+### Areas for Excellence
 1. Cloud Technology
 2. Programming
 3. IaC
