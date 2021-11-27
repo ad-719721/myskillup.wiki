@@ -7,5 +7,5 @@
 4. Networking
 5. Other Additional Areas
 
--------
-![](file:///Users/akashdas/Document/project/Project_plan/Project_plan.png)
+----
+
