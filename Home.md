@@ -12,5 +12,5 @@
 ### Plan Of Action: Work Flow
 ----
 
-*[Plan Of Action - Workflow](https://github.com/ad-719721/myskillup/wiki/Plan-Of-Action)*
+1. *[Plan Of Action - Workflow](https://github.com/ad-719721/myskillup/wiki/Plan-Of-Action)*
 
