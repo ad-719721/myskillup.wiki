@@ -12,5 +12,6 @@
 ### Plan Of Action: Work Flow
 ----
 
-1. *[Plan Of Action - Workflow](https://github.com/ad-719721/myskillup/wiki/Plan-Of-Action)*
+1. [Plan Of Action - Workflow](https://github.com/ad-719721/myskillup/wiki/Plan-Of-Action)
+2. [Skill Up Plan - 2022](https://github.com/ad-719721/myskillup/projects/1?fullscreen=true)
 
